@@ -1,0 +1,24 @@
+[submodule "AccountAbstraction"]
+	path = AccountAbstraction
+	url = https://github.com/arpitSatpute/AccountAbstraction.git
+[submodule "Airdrop"]
+	path = Airdrop
+	url = https://github.com/arpitSatpute/Airdrop.git
+[submodule "ArcCoin"]
+	path = ArcCoin
+	url = https://github.com/arpitSatpute/ArcCoin.git
+[submodule "Lottery"]
+	path = Lottery
+	url = https://github.com/arpitSatpute/Lottery.git
+[submodule "RebaseToken"]
+	path = RebaseToken
+	url = https://github.com/arpitSatpute/RebaseToken.git
+[submodule "uups"]
+	path = uups
+	url = https://github.com/arpitSatpute/UUPS.git
+[submodule "FundMe"]
+	path = FundMe
+	url = https://github.com/arpitSatpute/FundMe.git
+[submodule "ProxyContract"]
+	path = ProxyContract
+	url = https://github.com/arpitSatpute/ProxyContract.git
