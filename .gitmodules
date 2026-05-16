@@ -22,3 +22,6 @@
 [submodule "ProxyContract"]
 	path = ProxyContract
 	url = https://github.com/arpitSatpute/ProxyContract.git
+[submodule "DAO"]
+	path = DAO
+	url = https://github.com/arpitSatpute/DAO.git
